@@ -1,0 +1,3 @@
+Kami berencana menggunakan raspberry pi sebagai penghubung antara smartphone dengan arduino, namun kami mengalami kesulitan saat mengolah data dalam raspberry pi.
+Kami sudah berhasil sampai menghubungkan smartphone dengan raspberry pi menggunakan aplikasi telegram.
+Kami berharap dapat segera memecahkan masalah ini setelah acara Hackathon ini berakhir, dan kami akan terus belajar dan belajar agar di Hackathon selanjutnya kami dapat memberikan hasil yang terbaik. Sukses untuk kelompok QOP-TAMBALARA, dan sukses untuk Hackathon serta para mentor, kolaborator, fasilitator, dan semua yang mendukung acara ini. 
